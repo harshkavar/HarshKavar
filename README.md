@@ -24,10 +24,9 @@ YouTube Simulator: A functional management game with custom ranking systems and 
 Math & Science Tools: Developed various calculators and study aids for the GSEB Class 10 curriculum.
 
 🛠 Tech Stack
-Languages: HTML5, CSS3, JavaScript (ES6+)
+Languages: HTML5, CSS3, JavaScript (ES6+), Python, C, Java
 
-Tools: Git, GitHub, VS Code
-**harshkavar/HarshKavar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
 
 Here are some ideas to get you started:
 
