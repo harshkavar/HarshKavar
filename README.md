@@ -8,7 +8,7 @@ School: Shree Darshan Vidyalaya
 Location: Surendranagar, Gujarat, India 🇮🇳
 
 🏆 Achievements & Competitive Success
-TCS InQuizitive: Secured 9th Rank in the State (Gujarat).
+TCS InQuizitive:  On State level (Gujarat).
 
 ISRO Opportunity: Received a prestigious offer for an ISRO Visit, though I was unable to attend at the time.
 
